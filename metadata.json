@@ -1,0 +1,6 @@
+{
+  "name": "El Arca - Refugio de Información y Conversión Pos-Aviso",
+  "description": "Plataforma integral de evidencia histórica, estudio teológico comparativo, nube de testigos, guía sacramental de confesión y kit de emergencia espiritual pos-aviso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
